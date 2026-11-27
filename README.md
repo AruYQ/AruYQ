@@ -1,18 +1,22 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1A1B27,100:512BD4&height=210&section=header&text=Hi%2C%20I%27m%20Dustin%20(AruYQ)&fontSize=42&fontColor=70A5FD&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20App%20Developer%20%7C%20Tech%20%26%20Design%20Enthusiast&descAlignY=62&descSize=15&descColor=A9B1D6" width="100%" alt="Header Banner" />
 
-  <a href="https://github.com/AruYQ">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=70A5FD&center=true&vCenter=true&width=680&lines=Crafting+applications+to+simplify+everyday+routines.;Exploring+modern+tech%2C+AI%2C+and+clean+UI%2FUX.;Turning+ideas+into+practical%2C+reliable+software." alt="Typing Animation" />
-  </a>
+<h1>Hi, I'm Dustin (AruYQ) 👋</h1>
 
-  <br /><br />
+<h3>🎓 Computer Science Student &nbsp;•&nbsp; 💻 App Developer &nbsp;•&nbsp; 🎨 Tech & Design Enthusiast</h3>
 
-  <a href="https://instagram.com/dust.pth" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-dust.pth-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <img src="https://img.shields.io/badge/Discord-dust.pth-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  <img src="https://img.shields.io/github/followers/AruYQ?label=Followers&style=for-the-badge&color=70A5FD&labelColor=1A1B27" alt="GitHub Followers" />
-  <img src="https://komarev.com/ghpvc/?username=AruYQ&label=Views&color=512BD4&style=for-the-badge" alt="Profile Views" />
+<a href="https://github.com/AruYQ">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=70A5FD&center=true&vCenter=true&width=680&lines=Crafting+applications+to+simplify+everyday+routines.;Exploring+modern+tech%2C+AI%2C+and+clean+UI%2FUX.;Turning+ideas+into+practical%2C+reliable+software." alt="Typing Animation" />
+</a>
+
+<br /><br />
+
+<a href="https://instagram.com/dust.pth" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-dust.pth-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+<img src="https://img.shields.io/badge/Discord-dust.pth-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+<img src="https://img.shields.io/github/followers/AruYQ?label=Followers&style=for-the-badge&color=70A5FD&labelColor=1A1B27" alt="GitHub Followers" />
+<img src="https://komarev.com/ghpvc/?username=AruYQ&label=Views&color=512BD4&style=for-the-badge" alt="Profile Views" />
+
 </div>
 
 ---
@@ -67,7 +71,7 @@
 
 <div align="center">
 
-### 📊 GitHub Analytics & Activity
+### 📊 GitHub Analytics & Streak
 
 <p>
   <img src="https://github-readme-stats.vercel.app/api?username=AruYQ&show_icons=true&count_private=true&theme=tokyonight&bg_color=0D1117&border_color=30363D&hide_border=false" height="170" alt="AruYQ GitHub Stats" />
@@ -78,18 +82,10 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AruYQ&layout=compact&langs_count=8&theme=tokyonight&bg_color=0D1117&border_color=30363D&hide_border=false" alt="AruYQ Top Languages" />
 </p>
 
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AruYQ&theme=tokyo-night&bg_color=0D1117&area=true" width="95%" alt="AruYQ Contribution Graph" />
-</p>
-
-
 </div>
 
 ---
 
 <div align="center">
   <sub><i>"Crafting applications to simplify everyday routines & exploring the frontiers of modern tech and UI/UX."</i></sub>
-  <br /><br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1A1B27,100:512BD4&height=110&section=footer" width="100%" alt="Footer Banner" />
 </div>
-
