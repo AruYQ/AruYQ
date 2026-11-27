@@ -79,8 +79,9 @@
 </p>
 
 <p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AruYQ&bg_color=0D1117&color=70A5FD&line=38BDAE&point=BF91F3&area=true&hide_border=false&custom_title=AruYQ%27s%20Contribution%20Graph" width="95%" alt="AruYQ Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AruYQ&theme=tokyo-night&bg_color=0D1117&area=true" width="95%" alt="AruYQ Contribution Graph" />
 </p>
+
 
 </div>
 
